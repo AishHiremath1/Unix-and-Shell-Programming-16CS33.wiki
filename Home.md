@@ -9,12 +9,14 @@ bzcat
 
 2. -t --test
 * Check integrity of the specified file(s), but don't decompress them. This really performs a trial decompression and throws away the result.
+![](https://github.com/AishHiremath1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20t.PNG)
 
 ***
 
 3. -f --force
 * Force overwrite of output files. Normally, bzip2 will not overwrite existing output files. Also forces bzip2 to break hard links to files, which it otherwise wouldn't do.
 bzip2 normally declines to decompress files which don't have the correct magic header bytes. If forced (-f), however, it will pass such files through unmodified. This is how GNU gzip behaves.
+
 ***
 
 
