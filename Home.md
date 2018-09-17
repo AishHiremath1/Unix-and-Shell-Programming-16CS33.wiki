@@ -22,6 +22,7 @@ bzip2 normally declines to decompress files which don't have the correct magic h
 
 4. -k --keep
 * Keep (don't delete) input files during compression or decompression.
+![](https://github.com/AishHiremath1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20k.PNG)
 ***
 
 5. -s --small
