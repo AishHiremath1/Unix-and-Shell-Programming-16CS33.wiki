@@ -28,4 +28,5 @@ bzip2 normally declines to decompress files which don't have the correct magic h
 5. -s --small
 * Reduce memory usage, for compression, decompression and testing. Files are decompressed and tested using a modified algorithm which only requires 2.5 bytes per block byte. This means any file can be decompressed in 2300k of memory, albeit at about half the normal speed.
 During compression, -s selects a block size of 200k, which limits memory use to around the same figure, at the expense of your compression ratio. In short, if your machine is low on memory (8 megabytes or less), use -s for everything. 
+![](https://github.com/AishHiremath1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20s.PNG)
 ***
