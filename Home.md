@@ -4,10 +4,12 @@ bzcat
 ## OPTIONS
 1. -z --compress
 * The complement to -d: forces compression, regardless of the invocation name.
+![](https://github.com/AishHiremath1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20z.PNG)
 ***
 
 2. -t --test
 * Check integrity of the specified file(s), but don't decompress them. This really performs a trial decompression and throws away the result.
+
 ***
 
 3. -f --force
